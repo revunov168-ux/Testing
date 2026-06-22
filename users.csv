@@ -1,0 +1,6 @@
+username,role,active,expected_status
+alice_qa,tester,true,201
+bob_tester,admin,true,201
+clara_api,guest,false,403
+dima_qa_1001,tester,true,201
+eva_tester,blocked,false,403
